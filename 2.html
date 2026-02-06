@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Layanan Pangkas Rambut Neon</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle at top, #111 0%, #000 75%);
+            color: #fff;
+            min-height: 100vh;
+        }
+
+        /* SECTION LAYANAN */
+        .services {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        /* JUDUL NEON */
+        .services h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: #ff1a1a;
+            letter-spacing: 5px;
+            margin-bottom: 15px;
+            text-shadow:
+                0 0 5px #ff1a1a,
+                0 0 15px #ff0000,
+                0 0 35px #ff0000;
+            animation: neonFlicker 2.5s infinite alternate;
+        }
+
+        .services .subtitle {
+            color: #ccc;
+            letter-spacing: 2px;
+            margin-bottom: 60px;
+        }
+
+        /* GRID */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+        }
+
+        /* CARD */
+        .service-card {
+            background: rgba(0, 0, 0, 0.55);
+            border-radius: 18px;
+            padding: 35px 25px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            box-shadow:
+                0 0 15px rgba(255, 0, 0, 0.2),
+                inset 0 0 15px rgba(255, 0, 0, 0.1);
+        }
+
+        .service-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(120deg, transparent, rgba(255,0,0,0.6), transparent);
+            opacity: 0;
+            transition: 0.4s;
+        }
+
+        .service-card:hover::before {
+            opacity: 1;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow:
+                0 0 30px rgba(255, 0, 0, 0.6),
+                0 0 70px rgba(255, 0, 0, 0.4);
+        }
+
+        /* ICON */
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #ff1a1a;
+            text-shadow:
+                0 0 10px #ff1a1a,
+                0 0 25px #ff0000;
+        }
+
+        /* TITLE CARD */
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        /* DESC */
+        .service-card p {
+            font-size: 0.95rem;
+            color: #ccc;
+            line-height: 1.6;
+        }
+
+        /* PRICE */
+        .price {
+            margin-top: 18px;
+            font-weight: 600;
+            color: #ff1a1a;
+            text-shadow: 0 0 8px #ff0000;
+            font-size: 1.1rem;
+        }
+
+        /* ANIMATION */
+        @keyframes neonFlicker {
+            0% { opacity: 1; }
+            50% { opacity: 0.85; }
+            100% { opacity: 1; }
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            .services {
+                padding: 60px 6%;
+            }
+        }
+    </style>
+</head>
+<body>
+  
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="2">Layanan</a>
+        <a href="3">Galeri</a>
+        <a href="4">Kontak</a>
+    </nav>
+
+<section class="services">
+    <h1>Pangkas Rambut Neon</h1>
+    <p class="subtitle">Layanan Profesional • Modern • Berkualitas</p>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <div class="icon">✂️</div>
+            <h3>Pangkas Rambut</h3>
+            <p>Potongan rambut rapi dan modern sesuai bentuk wajah dan gaya Anda.</p>
+            <div class="price">Rp 25.000</div>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">💈</div>
+            <h3>Hair Styling</h3>
+            <p>Penataan rambut menggunakan produk premium agar tahan lama dan rapi.</p>
+            <div class="price">Rp 20.000</div>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🧔</div>
+            <h3>Beard Trim</h3>
+            <p>Perapian jenggot dan kumis agar terlihat bersih dan maskulin.</p>
+            <div class="price">Rp 15.000</div>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🧴</div>
+            <h3>Hair Treatment</h3>
+            <p>Perawatan rambut agar sehat, kuat, dan berkilau alami.</p>
+            <div class="price">Rp 30.000</div>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🎨</div>
+            <h3>Hair Coloring</h3>
+            <p>Pewarnaan rambut profesional dengan hasil tajam dan tahan lama.</p>
+            <div class="price">Rp 50.000</div>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">⚡</div>
+            <h3>Hair Tattoo</h3>
+            <p>Desain pola rambut unik untuk tampilan lebih berani dan stylish.</p>
+            <div class="price">Rp 40.000</div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
